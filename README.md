@@ -31,3 +31,7 @@
 | [Arithmetic Carry & Length Extrapolation](./research/arith-sandbox.md) | Why reversed digits and Abacus positional encodings enable length extrapolation in an 811K Transformer | EN |
 | [Instruction Dataset Quality Audit](./research/hf-data-audit.md) | Language split, turn length, duplication, and boilerplate audit across 15,176 conversations | EN |
 | [Data Efficiency & Retention Protocol at 11.4M](./research/proof-of-learning.md) | Data efficiency, learning speed, and pretrain-replay retention on a single 6 GB GPU | EN |
+
+## License
+
+The research notes and documentation in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE). Please credit **PixelPaw / Morpic Design Development** when sharing or adapting these materials. Model weights and private source code are not covered by this license.
