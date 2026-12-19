@@ -1,13 +1,28 @@
-# PixelPaw
+# PixelPaw LLM
 
 ![PixelPaw Animated Banner](./PixelPaw_Banne.gif)
 
-**PixelPaw** is a research and development project in artificial intelligence, aiming to push the limits of AI to be as small as possible while preserving its ability to learn and process under limited resources (< 1 GB RAM, trained from scratch on a single 6 GB consumer GPU).
+**PixelPaw LLM** is an experimental AI project currently in development. The goal is an AI with its own character that asks questions back, helps people draw out and refine their thinking, and offers a perspective when asked instead of simply producing answers on command. We leave the thinking to you when you want to work it out yourself.
 
-- **Website & Research Portal:** https://pixelpaw.space/research/
+## Two Tracks in Development
+
+Two separate model tracks are active at the same time:
+
+- **Larger model track:** developing a bigger model for stronger thinking, conversation, and knowledge.
+- **Smaller model track:** starting from the current extremely small model at around 47M parameters, we keep trying to make it even smaller while making it a better thinking partner.
+
+Both tracks serve the same goal: an AI that helps people think more clearly, not just respond faster. They are developed and trained separately.
+
+## Links
+
+- **Website:** https://pixelpaw.space/
+- **Product:** https://pixelpaw.space/product/
+- **Research Portal:** https://pixelpaw.space/research/
 - **Live Chat Demo:** https://chat.pixelpaw.space/
 
-## Current Milestone (`pixel-50m`)
+## Current Model (`pixel-50m`)
+
+The current public web demo runs the tiny Track B model. It has 46.94M parameters (`pixel-50m`, up from the earlier 11.41M `pixel-loop` v1) and is an experiment toward a more thoughtful assistant that also runs on limited hardware (< 1 GB RAM, trained from scratch on a single 6 GB consumer GPU).
 
 | Metric | Value |
 |---|---|
@@ -17,7 +32,7 @@
 | Pretraining Corpus | ~990M Thai tokens (FineWeb-2 `tha_Thai` + curated WangchanLION) |
 | Context Window | 1,024 native · 100K+ via `[MEM]` exact retrieval (98.7% open-book cloze) |
 | Language Modeling | `0.5640` held-out Thai Wikipedia bits/byte (down from `0.7104` at 11.41M) |
-| Open-Ended Evaluation | `7.5 / 15` hand-scored Thai chat evaluation (up from `1.5–2.0 / 15` at 11.41M) |
+| Open-Ended Evaluation | `7.5 / 15` hand-scored Thai chat evaluation (up from `1.5-2.0 / 15` at 11.41M) |
 
 ## Published Research
 
